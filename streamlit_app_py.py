@@ -49,7 +49,7 @@ alrededor del mundo, conocer las fuentes de energía más utilizadas y entender
 cómo se distribuye la capacidad de generación entre diferentes países.
 
 **Autor:** Oscar Alejandro Rodríguez Hernández
-**Curso:** Analítica de Datos
+**Curso:** Programacion para el analísis de Datos
 **Universidad Nacional Abierta y a Distancia (UNAD)
 """)
 
