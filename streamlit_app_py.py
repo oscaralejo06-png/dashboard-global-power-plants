@@ -263,7 +263,7 @@ try:
         df_filtrado["country_long"],
         df_filtrado["fuel1"]
     )
-st.divider()
+
     if tabla.shape[0] > 1 and tabla.shape[1] > 1:
 
         chi2, p, dof, expected = chi2_contingency(tabla)
