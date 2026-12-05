@@ -148,7 +148,7 @@ if "latitude" in df_filtrado.columns and "longitude" in df_filtrado.columns:
         hover_data=["country_long"],
         projection="natural earth"
     )
-st.divider()
+
     st.plotly_chart(mapa, use_container_width=True)
 st.divider()
 # =====================================================
